@@ -15,10 +15,10 @@
         "@aws-sdk/client-sqs": "3.993.0",
         "@nangohq/utils": "file:../utils",
         "@stomp/stompjs": "7.1.1",
-        "dd-trace": "5.117.0",
+        "dd-trace": "5.131.1",
         "uuid": "14.0.0",
-        "ws": "8.21.0",
-        "zod": "4.3.6"
+        "ws": "8.23.0",
+        "zod": "4.6.6"
     },
     "devDependencies": {
         "@nangohq/types": "file:../types",

@@ -12,11 +12,11 @@
     },
     "dependencies": {
         "@nangohq/utils": "file:../utils",
-        "dd-trace": "5.117.0",
+        "dd-trace": "5.131.1",
         "form-data": "4.0.6",
         "mailgun.js": "13.2.0",
-        "nodemailer": "10.0.13",
-        "ws": "8.21.0"
+        "nodemailer": "10.1.4",
+        "ws": "8.23.0"
     },
     "devDependencies": {
         "@nangohq/types": "file:../types",
